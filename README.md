@@ -1,2 +1,2 @@
-# HMC-Website
-Humboldt Mining Company, LLC corporate website
+# Humboldt-Mining-Company-Website
+HMC website 
